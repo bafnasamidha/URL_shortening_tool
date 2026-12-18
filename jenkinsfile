@@ -1,6 +1,18 @@
-pipeline
+pipeline{
   agent any
+  parameters{ 
+
+  }
+  tools{
+    
+  }
   stages{
+
+    when{
+      expression{ 
+
+      }
+    }
     stage("build"){
       steps{
         echo 'building the application...'
