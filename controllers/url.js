@@ -16,12 +16,14 @@ async function handleGenerateShortUrl(req,res){
         shortId:shortId,
         redirectUrl: body.url,
         visitHistory:[],
-        createdBy:req.user._id,
+        // createdBy:req.user._id,
     });
 
-    return res.redirect("/",{
-        shortId: shortId
-    })
+    // return res.redirect("/",{
+        // shortId: shortId
+    // })
+
+    return res.redirect("/");
 
 }
 
