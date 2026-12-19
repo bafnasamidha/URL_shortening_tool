@@ -22,7 +22,9 @@ async function handleUserLogin(req,res){
     const entry=await user.findOne({
         email,password
     });
+
     // console.log(user);
+    
     if(!entry){
         res.redirect("/",{
             err:"Invalid username or password"
